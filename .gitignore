@@ -1,0 +1,48 @@
+# Local environments
+.venv*/
+venv*/
+env/
+ENV/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Builds and packaging
+build/
+dist/
+*.egg-info/
+
+# Local experiment data and model exports
+/results/
+*.femproject
+*.stl
+*.obj
+*.step
+*.stp
+*.npz
+*.pstats
+*.log
+
+# Local configuration, credentials and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.pem
+*.key
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
